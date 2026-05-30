@@ -11,7 +11,7 @@ st.subheader("ดึงข้อมูลโดยตรงจากไฟล์
 @st.cache_data(ttl=60) # ให้รีเฟรชข้อมูลใหม่จากไฟล์ Excel ทุกๆ 60 วินาที
 def load_excel_data():
     # ⚠️ ให้แทนที่ลิงก์ด้านล่างนี้ด้วย URL ลิงก์ตรง (Direct Download Link) ของไฟล์ Excel ของคุณที่อยู่บน Cloud
-    excel_url = "https://egatucc-my.sharepoint.com/:x:/g/personal/599658_egat_co_th/IQAxrHVHEFhZTpNxWxqeMvUyAVtpP_Y18p58yKlc8AilAtw?e=Jnb566"
+    excel_url = "https://egatucc-my.sharepoint.com/:x:/g/personal/599658_egat_co_th/IQAxrHVHEFhZTpNxWxqeMvUyAQsWTt887UlRxwbTnEudT0w?e=aMdvKM"
     
     # อ่านชีท 'มี.ค.' และ 'รายชื่อพขร.' เข้ามาในระบบ Python
     df_march = pd.read_excel(excel_url, sheet_name="มี.ค.")
